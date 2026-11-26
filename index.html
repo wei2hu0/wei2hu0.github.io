@@ -13,7 +13,7 @@ title: Home
   Prof. <a href="http://bhooi.github.io/" target="_blank">Bryan Hooi</a> and Prof. <a href="https://zemin-liu.github.io/" target="_blank">Zemin Liu</a>.
   Before that, I was a visiting student at the University of Helsinki, where I was supervised by Prof. <a href="https://www.cs.helsinki.fi/u/jilu/" target="_blank">Jiaheng Lu</a>. 
   
-  Moreover, I have served as the Senior PC member for CIKM (2025,2026) and Area Chair for ICLR (2027).
+  Moreover, I have served as the Senior PC member for CIKM (2025,2026), and Area Chair for ICLR (2027) and ICML (2027).
 
   </p>
 
@@ -386,7 +386,7 @@ I developed <strong>PDF-Editor</strong>, a free, lightweight, offline, and open-
 <div class="docs-section" id="services">
   <h4><b>Services</b></h4>
   
-  <p> I have served as the Program Committee/Reviewer for the following conferences and journals. </p>
+  <p> I have served as the Area Chair/Program Committee/Reviewer for the following conferences and journals. </p>
   
   <ul class="tab-nav">
     <li><div class="button active" data-ref="#services-conferences">Conferences</div></li>
@@ -402,6 +402,9 @@ I developed <strong>PDF-Editor</strong>, a free, lightweight, offline, and open-
         <div class="paper">
           <p class="title"><b>{{ paper.title }}</b></p>
           <p><i>{{ paper.role }}</i></p>
+		  {% if paper.role2 %}
+			<p><i>{{ paper.role2 }}</i></p>
+		  {% endif %}
         </div>
       {% endfor %}
     </div>

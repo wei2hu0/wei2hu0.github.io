@@ -11,6 +11,7 @@ services:
 
   - title: ICML (<a href="https://icml.cc/Conferences/2025/ProgramCommittee" target="_blank">2025</a>, 2026)
     role: "ICML 2026 Gold Reviewer Award"
+    role2: "ICML 2027 Area Chair"
     conference: y 
 
   - title: CVPR (2026)
