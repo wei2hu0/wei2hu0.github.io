@@ -1,4 +1,13 @@
 papers:
+  - title: "ReGraph: Iterative Graph Reading for Open-Ended Reasoning with Large Language Models"
+    authors: "<b>Wei Zhuo</b>, Siqiang Luo"
+    venue: "<b>ICLR</b> 2027: International Conference on Learning Representations. 2027."
+    # underreview: "https://arxiv.org/"
+    paper_pdf: "https://openreview.net/pdf?id=Umr7o4QlqL"
+    # code: "https://github.com/JhuoW/MF-GIA"
+    selected: y
+
+
   - title: "Large Language Models as Graph Computational Solvers via Topology-aware Residual Attention"
     authors: "<b>Wei Zhuo</b>, Siqiang Luo"
     venue: "<b>NeurIPS</b> 2026: Advances in Neural Information Processing Systems. 2026."
@@ -81,6 +90,15 @@ papers:
     paper_pdf: "https://onlinelibrary.wiley.com/doi/full/10.1155/2019/8106073"
     code: "https://github.com/JhuoW/CAHNE"
     selected: y
+
+  - title: "Federated Few-Shot Graph Domain Generalization with Non-Aligned Label Spaces"
+    authors: "Haoran Shi, Hao Zhu, <b>Wei Zhuo</b>, Jiahong Liu, Zhuang Qi, Yifei Zhang, Xiaoli Tang, Han Yu"
+    venue: "<b>ICLR</b> 2027: International Conference on Learning Representations. 2027."
+    # underreview: "https://arxiv.org/"
+    paper_pdf: "https://openreview.net/pdf?id=Id9RBNSwPz"
+    # code: "https://github.com/JhuoW/MF-GIA"
+    selected: y
+
 
   - title: "LLM-Guided Semantic Graph Decomposition with Adaptive Operator Allocation for Large-Scale Spatio-Temporal Forecasting"
     authors: "Shuhao Li, Weidong Yang, <b>Wei Zhuo</b>, Yue Cui, Fan Zhang, Siqiang Luo "
