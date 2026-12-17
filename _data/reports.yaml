@@ -1,0 +1,7 @@
+reports:
+  - title: "Small First, Large on Demand: Real-Time Formula Recognition with a Multimodal LLM Cascade "
+    authors: "<b>Wei Zhuo</b>"
+    venue: "Technical Report, December 2026."
+    report_pdf: "/assets/reports/screen2tex_tr.pdf"
+    github: "https://github.com/JhuoW/OpenMathpix"
+    huggingface: "https://huggingface.co/wei2hu0/screen2tex-student-104m"
